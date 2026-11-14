@@ -309,15 +309,17 @@
       "hachi:*",
       "task:*",
       "zenv:*",
+      "aws *",
       "codex exec:*"
     ]
   },
   "effortLevel": "high",
   "askUserQuestionTimeout": "never",
   "autoUpdatesChannel": "stable",
+  "tui": "fullscreen",
   "theme": "auto",
   "preferredNotifChannel": "terminal_bell",
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
-  "tui": "fullscreen"
+  "switchModelsOnFlag": true
 }
