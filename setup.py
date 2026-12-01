@@ -158,6 +158,7 @@ def build_groups(home: Path = HOME) -> list[Group]:
             Link("bin/herdr-label", f"{home}/.local/bin/herdr-label"),
             Link("bin/herdr-new-tab", f"{home}/.local/bin/herdr-new-tab"),
             Link("bin/codex-worktree", f"{home}/.local/bin/codex-worktree"),
+            Link("bin/agy-worktree", f"{home}/.local/bin/agy-worktree"),
             Link("bin/cwr", f"{home}/.local/bin/cwr"),
         ]),
     ]

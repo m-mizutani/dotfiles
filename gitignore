@@ -5,6 +5,7 @@
 **/.claude/settings.local.json
 .claude/worktrees
 .codex/worktrees
+.agy/worktrees
 .cckiro/
 .spec/
 /tmp
