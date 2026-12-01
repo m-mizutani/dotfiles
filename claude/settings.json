@@ -309,7 +309,7 @@
       "hachi:*",
       "task:*",
       "zenv:*",
-      "aws *",
+      "asm *",
       "codex exec:*"
     ]
   },
@@ -319,7 +319,8 @@
   "tui": "fullscreen",
   "theme": "auto",
   "preferredNotifChannel": "terminal_bell",
+  "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
-  "switchModelsOnFlag": true
+  "model": "opus"
 }
